@@ -1,0 +1,4 @@
+Teacher ID: T101
+Name: John
+Subject: Mathematics
+Department: Computer Science

@@ -1,0 +1,3 @@
+Course ID: C101
+Course Name: Computer Science
+Duration: 4 Years

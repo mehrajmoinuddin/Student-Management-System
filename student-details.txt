@@ -1,0 +1,5 @@
+Student ID: 103
+Name: Mohammad
+Department: Computer Science
+College: Student Management System
+Year: Final Year
